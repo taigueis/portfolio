@@ -58,11 +58,12 @@ export function Hero() {
           </Magnetic>
         </div>
 
-        <div style={delayStyle(4)} className="animate-fade-up flex flex-wrap items-center justify-center gap-x-4 gap-y-2 pt-2">
+        <div style={delayStyle(4)} className="animate-fade-up flex flex-col items-center gap-2 pt-2 sm:flex-row sm:gap-4">
           <span className="inline-flex items-center gap-2 font-mono text-xs text-foreground-subtle">
             <span className="h-1.5 w-1.5 rounded-full bg-success" aria-hidden="true" />
             {profile.status}
           </span>
+          <div className="flex items-center gap-2">
           <a
             href={profile.links.github}
             target="_blank"
@@ -81,6 +82,7 @@ export function Hero() {
           >
             <LinkedinIcon className="h-[17px] w-[17px]" />
           </a>
+        </div>
         </div>
       </div>
     </section>
