@@ -27,7 +27,7 @@ export function Navbar() {
   return (
     <nav
       className={cn(
-        "animate-fade-down fixed top-4 left-1/2 z-50 flex w-[calc(100%-2rem)] max-w-fit -translate-x-1/2 items-center gap-1 overflow-x-auto scrollbar-none rounded-full border border-border bg-background-elevated/80 px-2 py-2 backdrop-blur-md transition-shadow duration-300 sm:top-6",
+        "animate-fade-down fixed top-4 left-1/2 z-50 flex w-[calc(100%-2rem)] max-w-fit -translate-x-1/2 items-center gap-1 overflow-x-auto scrollbar-none rounded-full border border-border bg-background-elevated px-2 py-2 backdrop-blur-md transition-shadow duration-300 sm:top-6",
         scrolled && "shadow-[0_8px_30px_rgba(0,0,0,0.4)]"
       )}
     >

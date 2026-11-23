@@ -8,9 +8,9 @@ import { SectionHeading } from "@/components/ui/section-heading";
 import { StatusBadge } from "@/components/ui/status-badge";
 import { Footer } from "@/components/sections/footer";
 
-const title = "União das Francesinhas — Case Study Técnico | Tiago Costa";
+const title = "União das Francesinhas: Case Study Técnico | Tiago Costa";
 const description =
-  "Case study técnico da plataforma União das Francesinhas: gestão de ementa em árvore a 3 níveis, motor timezone-aware para reabertura após férias (WEST) e hardening de segurança do painel administrativo.";
+  "Case study da União das Francesinhas: ementa em árvore a 3 níveis, reabertura após férias com fuso horário (WEST) e segurança do painel de administração.";
 
 export const metadata: Metadata = {
   title,
@@ -36,7 +36,7 @@ const architecture = [
   {
     icon: Database,
     title: "Gestão de Ementa em Árvore a 3 Níveis",
-    body: "A ementa é modelada como uma árvore de três níveis — Categorias, Subcategorias e Itens — com integridade relacional garantida ao nível do schema via Prisma ORM. Cada item mantém a sua própria lista de alergénicos com CRUD completo, e apagar ou reordenar um nó da árvore propaga corretamente para os seus descendentes sem deixar registos órfãos na base de dados.",
+    body: "A ementa é modelada como uma árvore de três níveis (Categorias, Subcategorias e Itens) com integridade relacional garantida ao nível do schema via Prisma ORM. Cada item mantém a sua própria lista de alergénicos com CRUD completo, e apagar ou reordenar um nó da árvore propaga corretamente para os seus descendentes sem deixar registos órfãos na base de dados.",
   },
   {
     icon: Timer,
@@ -105,7 +105,7 @@ export default function UniaoFrancesinhasPage() {
           <div className="rounded-(--radius-lg) glass p-7 text-sm leading-relaxed text-foreground-muted sm:p-8 sm:text-base">
             <p>
               Antes desta plataforma, a ementa vivia em documentos estáticos e a reabertura após
-              férias era comunicada manualmente, com margem real para erro humano — datas erradas,
+              férias era comunicada manualmente, com margem real para erro humano: datas erradas,
               esquecimento de atualizar o horário de verão, ou alergénicos desatualizados numa
               ementa impressa. O objetivo do projeto foi eliminar essa fragilidade operacional:
               dar à equipa um painel onde a ementa se edita como uma árvore estruturada, e deixar

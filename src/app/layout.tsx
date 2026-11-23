@@ -17,7 +17,7 @@ const geistMono = Geist_Mono({
 
 const title = "Tiago Costa | Software Engineer & Fullstack Developer";
 const description =
-  "Portfólio de Engenharia de Software e Desenvolvimento Fullstack. Desenvolvimento de plataformas web e backend com Next.js, TypeScript, Spring Boot e Laravel, da base de dados à interface.";
+  "Portfólio de Tiago Costa, engenheiro de software fullstack. Plataformas web e backend com Next.js, TypeScript, Spring Boot e Laravel, da base de dados à interface.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),

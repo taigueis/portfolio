@@ -25,15 +25,15 @@ export function About() {
               linha de código, e só depois desenhar a arquitetura que o vai suportar a longo prazo.
             </p>
             <p>
-              Sinto-me em casa tanto na base de dados como na interface — desde a modelação de
+              Sinto-me em casa tanto na base de dados como na interface, desde a modelação de
               esquemas relacionais e a escrita de consultas eficientes, até à construção de
               interfaces fluidas e acessíveis com React e Next.js. Essa visão de ponta a ponta é
               o que me permite tomar decisões de arquitetura com consciência do impacto real que
               têm no utilizador final.
             </p>
             <p>
-              Trabalho com autonomia em todas as fases de um projeto — do levantamento de
-              requisitos ao deploy em produção — e dou valor a código legível, testável e a boas
+              Trabalho com autonomia em todas as fases de um projeto, do levantamento de
+              requisitos ao deploy em produção, e dou valor a código legível, testável e a boas
               práticas de segurança desde o primeiro commit, não como um passo extra, mas como
               parte inseparável de construir bem.
             </p>

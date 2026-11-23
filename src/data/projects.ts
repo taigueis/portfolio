@@ -66,7 +66,7 @@ export const projects: Project[] = [
   {
     title: "Plataforma de Gestão de Horários",
     description:
-      "Gestão de escalas de turnos numa loja de retalho, desenvolvida em equipa com a Omnium Retail nos Projetos II e III. Três módulos num único projeto Maven — API REST (Spring Boot), cliente desktop (JavaFX) e interface web — com geração automática de propostas mensais de horário, pedidos de folga e permutas entre colaboradores, aprovação de preferências pela gerência e relatórios mensais de horas. O Projeto III dá continuidade ao trabalho com uma nova stack em Laravel.",
+      "Gestão de escalas de turnos numa loja de retalho, desenvolvida em equipa com a Omnium Retail nos Projetos II e III. Três módulos num único projeto Maven: API REST (Spring Boot), cliente desktop (JavaFX) e interface web, com geração automática de propostas mensais de horário, pedidos de folga e permutas entre colaboradores, aprovação de preferências pela gerência e relatórios mensais de horas. O Projeto III dá continuidade ao trabalho com uma nova stack em Laravel.",
     stack: ["Java 25", "Spring Boot", "Spring Data JPA", "PostgreSQL", "JavaFX", "Maven"],
     status: "Open Source",
     context: "Projeto Empresarial · Omnium Retail",
@@ -77,7 +77,7 @@ export const projects: Project[] = [
   {
     title: "Pede Já",
     description:
-      "Plataforma de food delivery com quatro interfaces dedicadas por papel — Cliente, Restaurante, Admin e DevOps. Inclui fila operacional em tempo real com alertas de SLA, despacho de estafetas in-house sem dependência de serviços externos, dashboard enterprise com KPIs e aprovação de novos parceiros, e onboarding de restaurantes sujeito a validação. Projeto de equipa, concluído como MVP e entretanto descontinuado.",
+      "Plataforma de food delivery com quatro interfaces dedicadas por papel: Cliente, Restaurante, Admin e DevOps. Inclui fila operacional em tempo real com alertas de SLA, despacho de estafetas in-house sem dependência de serviços externos, dashboard enterprise com KPIs e aprovação de novos parceiros, e onboarding de restaurantes sujeito a validação. Projeto de equipa, concluído como MVP e entretanto descontinuado.",
     stack: ["React", "Vite", "Supabase", "Tailwind CSS"],
     status: "Descontinuado",
     context: "Projeto de Equipa",

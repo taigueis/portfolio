@@ -29,7 +29,7 @@ export function FeaturedProject() {
               href={featuredProject.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="group relative block cursor-pointer overflow-hidden rounded-xl border border-white/10 bg-zinc-950/60 shadow-2xl backdrop-blur-sm lg:col-span-3"
+              className="group relative block cursor-pointer overflow-hidden rounded-xl border border-white/10 bg-zinc-950/60 shadow-2xl backdrop-blur-sm lg:col-span-3 lg:self-center"
             >
               <div className="flex h-10 items-center gap-3 border-b border-white/5 bg-zinc-900/80 px-4">
                 <div className="flex gap-1.5">

@@ -10,13 +10,6 @@ export function Contact() {
     <section id="contacto" className="mx-auto max-w-4xl px-6 py-28">
       <Reveal>
         <div className="relative overflow-hidden rounded-(--radius-lg) glass px-8 py-16 text-center sm:px-16">
-          <div
-            className="pointer-events-none absolute left-1/2 top-0 h-64 w-96 -translate-x-1/2 -translate-y-1/3 opacity-50"
-            style={{
-              background:
-                "radial-gradient(closest-side, rgba(124,108,255,0.2), transparent 75%)",
-            }}
-          />
           <div className="relative z-10 flex flex-col items-center gap-6">
             <span className="font-mono text-xs tracking-wide text-accent">{"// contacto"}</span>
             <h2 className="text-balance text-3xl font-medium tracking-tight text-foreground sm:text-4xl">

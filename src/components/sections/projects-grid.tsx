@@ -16,7 +16,7 @@ const groups: {
   columns: string;
 }[] = [
   { tier: "flagship", label: "Projetos principais", columns: "lg:grid-cols-3" },
-  { tier: "client", label: "Sites para clientes", columns: "lg:grid-cols-3" },
+  { tier: "client", label: "Sites para clientes", columns: "sm:grid-cols-2" },
   { tier: "academic", label: "Académico & hackathons", columns: "lg:grid-cols-3" },
   { tier: "personal", label: "Ferramentas pessoais", columns: "lg:grid-cols-2" },
 ];
