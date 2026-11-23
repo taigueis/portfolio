@@ -14,15 +14,15 @@ export function Hero() {
   return (
     <section
       id="top"
-      className="relative flex min-h-[92vh] flex-col justify-center overflow-hidden px-6 pt-32 pb-20"
+      className="relative flex min-h-[92vh] flex-col items-center justify-center overflow-hidden px-6 pt-32 pb-20"
     >
       <div className="mask-fade pointer-events-none absolute inset-0">
         <DotField />
       </div>
-      <div className="relative z-10 mx-auto flex w-full max-w-6xl flex-col items-start gap-7 text-left">
+      <div className="relative z-10 flex max-w-3xl flex-col items-center gap-7 text-center">
         <AnimatedHeading
           delay={0.2}
-          className="max-w-4xl text-balance text-4xl font-medium leading-[1.08] tracking-tight text-foreground sm:text-6xl"
+          className="text-balance text-4xl font-medium leading-[1.08] tracking-tight text-foreground sm:text-6xl"
           segments={[
             { text: "Engenharia de software com" },
             { text: "rigor arquitetural", className: "text-foreground-muted" },
@@ -33,7 +33,7 @@ export function Hero() {
 
         <p
           style={delayStyle(2)}
-          className="animate-fade-up max-w-xl text-pretty text-base leading-relaxed text-foreground-muted sm:text-lg"
+          className="animate-fade-up max-w-xl text-balance text-base leading-relaxed text-foreground-muted sm:text-lg"
         >
           Sou o {profile.name}, {profile.role} especializado no desenvolvimento Fullstack
           Web & Backend. Construo sites e plataformas em Next.js, Spring Boot e Laravel, desde
@@ -42,7 +42,7 @@ export function Hero() {
 
         <div
           style={delayStyle(3)}
-          className="animate-fade-up flex flex-wrap items-center gap-3"
+          className="animate-fade-up flex flex-wrap items-center justify-center gap-3"
         >
           <Magnetic>
             <LinkButton href="#projetos" variant="primary">
@@ -58,7 +58,7 @@ export function Hero() {
           </Magnetic>
         </div>
 
-        <div style={delayStyle(4)} className="animate-fade-up flex flex-wrap items-center gap-x-4 gap-y-2 pt-2">
+        <div style={delayStyle(4)} className="animate-fade-up flex flex-wrap items-center justify-center gap-x-4 gap-y-2 pt-2">
           <span className="inline-flex items-center gap-2 font-mono text-xs text-foreground-subtle">
             <span className="h-1.5 w-1.5 rounded-full bg-success" aria-hidden="true" />
             {profile.status}
@@ -68,7 +68,7 @@ export function Hero() {
             target="_blank"
             rel="noopener noreferrer"
             aria-label="GitHub"
-            className="flex h-9 w-9 max-sm:-ml-2.5 items-center justify-center rounded-full text-foreground-subtle transition-colors duration-200 hover:bg-surface-hover hover:text-foreground"
+            className="flex h-9 w-9 items-center justify-center rounded-full text-foreground-subtle transition-colors duration-200 hover:bg-surface-hover hover:text-foreground"
           >
             <GithubIcon className="h-[17px] w-[17px]" />
           </a>
