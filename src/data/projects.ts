@@ -3,7 +3,7 @@ export type Metric = {
   value: string;
 };
 
-export type ProjectStatus = "Em Produção" | "Em Desenvolvimento" | "Open Source" | "Descontinuado";
+export type ProjectStatus = "Em Produção" | "Em Desenvolvimento" | "Open Source" | "Descontinuado" | "Proposta";
 
 export type FeaturedProject = {
   title: string;
@@ -42,7 +42,7 @@ export const featuredProject: FeaturedProject = {
 /**
  * Grupos de apresentação da grelha, pela ordem em que são mostrados:
  * - flagship: os trabalhos de maior peso técnico (cartões grandes);
- * - client:   sites institucionais entregues a clientes reais;
+ * - client:   sites para negócios locais (encomendados ou propostos);
  * - academic: trabalhos de unidades curriculares e hackathons;
  * - personal: ferramentas e utilitários pessoais.
  */
@@ -66,18 +66,17 @@ export const projects: Project[] = [
   {
     title: "Plataforma de Gestão de Horários",
     description:
-      "Gestão de escalas de turnos numa loja de retalho, desenvolvida em equipa com a Omnium Retail nos Projetos II e III. Três módulos num único projeto Maven: API REST (Spring Boot), cliente desktop (JavaFX) e interface web, com geração automática de propostas mensais de horário, pedidos de folga e permutas entre colaboradores, aprovação de preferências pela gerência e relatórios mensais de horas. O Projeto III dá continuidade ao trabalho com uma nova stack em Laravel.",
+      "Gestão de escalas de turnos numa loja de retalho, desenvolvida em equipa nos Projetos II e III. Três módulos num único projeto Maven: API REST (Spring Boot), cliente desktop (JavaFX) e interface web, com geração automática de propostas mensais de horário, pedidos de folga e permutas entre colaboradores, aprovação de preferências pela gerência e relatórios mensais de horas. O Projeto III dá continuidade ao trabalho com uma nova stack em Laravel.",
     stack: ["Java 25", "Spring Boot", "Spring Data JPA", "PostgreSQL", "JavaFX", "Maven"],
     status: "Open Source",
-    context: "Projeto Empresarial · Omnium Retail",
+    context: "Projeto II e III",
     tier: "flagship",
-    repoUrl: "https://github.com/franciscox05/PlataformaGestaoHorarios",
     category: "Algoritmos & Bases de Dados",
   },
   {
     title: "Pede Já",
     description:
-      "Plataforma de food delivery com quatro interfaces dedicadas por papel: Cliente, Restaurante, Admin e DevOps. Inclui fila operacional em tempo real com alertas de SLA, despacho de estafetas in-house sem dependência de serviços externos, dashboard enterprise com KPIs e aprovação de novos parceiros, e onboarding de restaurantes sujeito a validação. Projeto de equipa, concluído como MVP e entretanto descontinuado.",
+      "Contribuição para um projeto do Francisco Gomes: plataforma de entrega de comida em Barcelos, com interfaces para cliente, restaurante e administração. O nosso trabalho ficou por concluir; a plataforma que a Pede Já usa hoje não foi feita por nós.",
     stack: ["React", "Vite", "Supabase", "Tailwind CSS"],
     status: "Descontinuado",
     context: "Projeto de Equipa",
@@ -113,8 +112,8 @@ export const projects: Project[] = [
     description:
       "Site institucional multi-página para uma clínica de medicina dentária: páginas dedicadas por especialidade, blog clínico, galeria de casos reais com comparação antes/depois, formulário de marcação de consulta e contacto direto via WhatsApp. SEO técnico completo (sitemap, robots, Open Graph dinâmico) para maximizar a descoberta orgânica.",
     stack: ["Next.js", "TypeScript", "Tailwind CSS", "Vercel"],
-    status: "Em Produção",
-    context: "Cliente Real",
+    status: "Proposta",
+    context: "Iniciativa Própria",
     tier: "client",
     liveUrl: "https://clinica-dentaria-santa-catarina.vercel.app",
     category: "Fullstack",
@@ -124,8 +123,8 @@ export const projects: Project[] = [
     description:
       "Site institucional para um restaurante de peixe e marisco em Póvoa de Varzim, com secções de ementa estruturada, mapa de localização integrado e ligação direta para reserva de mesa. Foco em performance e SEO local para captação de clientes da zona.",
     stack: ["Next.js", "TypeScript", "Tailwind CSS", "Vercel"],
-    status: "Em Produção",
-    context: "Cliente Real",
+    status: "Proposta",
+    context: "Iniciativa Própria",
     tier: "client",
     liveUrl: "https://restaurante-chelsea.vercel.app",
     category: "Fullstack",
@@ -135,8 +134,8 @@ export const projects: Project[] = [
     description:
       "Site institucional para um restaurante tradicional português em Vila do Conde, com ementa detalhada por secções, galeria de imagens e fluxo de reserva de mesa. Estruturado para conversão de visitantes em clientes através de contactos diretos e prova social (avaliações).",
     stack: ["Next.js", "TypeScript", "Tailwind CSS", "Vercel"],
-    status: "Em Produção",
-    context: "Cliente Real",
+    status: "Proposta",
+    context: "Iniciativa Própria",
     tier: "client",
     liveUrl: "https://sabores-snackbar.vercel.app",
     category: "Fullstack",
@@ -146,8 +145,8 @@ export const projects: Project[] = [
     description:
       "Site institucional para uma esteticista em Amorim, Póvoa de Varzim, pensado para clientes que chegam do Instagram e do WhatsApp: serviços por categoria (unhas, pés, depilação laser), produtos e formações, e marcação por WhatsApp com mensagem pré-preenchida. Inclui ainda o desenho de um cartão NFC de avaliações para o balcão.",
     stack: ["Astro","Tailwind CSS","Vercel"],
-    status: "Em Produção",
-    context: "Cliente Real",
+    status: "Em Desenvolvimento",
+    context: "Em Lançamento",
     tier: "client",
     liveUrl: "https://gabi-estetica.vercel.app",
     category: "Fullstack",
@@ -155,10 +154,10 @@ export const projects: Project[] = [
   {
     title: "Raiz",
     description:
-      "Protótipo mobile-first desenvolvido em equipa no hackathon UNIVC x Untile para fixar jovens em Viana do Castelo: planos espontâneos e presenciais com vagas limitadas, uma árvore pessoal que cresce a cada plano e um guia de IA local com voz, servido por função serverless com fallback para respostas pré-escritas.",
+      "Protótipo mobile-first desenvolvido em equipa no hackathon UNIPVC x Untile para fixar jovens em Viana do Castelo: planos espontâneos e presenciais com vagas limitadas, uma árvore pessoal que cresce a cada plano e um guia de IA local com voz, servido por função serverless com fallback para respostas pré-escritas.",
     stack: ["React 19","Vite","Tailwind CSS","Leaflet","API Claude","Vercel"],
     status: "Descontinuado",
-    context: "Hackathon · UNIVC x Untile",
+    context: "Hackathon · UNIPVC x Untile",
     tier: "academic",
     category: "Inteligência Artificial",
   },
